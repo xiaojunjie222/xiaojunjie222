@@ -89,7 +89,7 @@ flowchart LR
 
 ##### 工程问题与解决记录<br><br>**[Agent Tool Search：用 TF-IDF 做工具粗筛](./notes/agent-tool-search-tfidf.md)**<br>从工具卡建索引、TF/IDF 字段权重与余弦排序讲起，对比 TF-IDF 和 Embedding 检索，并给出关键词保底、TF-IDF 粗筛、Top-K 语义重排的组合方式。
 
-- **[机器人接管后“窜一下”：成因、修复与取舍](./notes/robot-action-dispatch-improvements.md)**
+- **[Agent Tool Search：工具过多时如何挑选工具](./notes/agent-tool-search-tfidf.md)**<br>通过工具名、searchHint 和描述构建 TF-IDF 索引，先从全量工具中召回 Top-K，再配合关键词保底和 Embedding 重排，降低工具误选与上下文开销。<br><br>- **[机器人接管后“窜一下”：成因、修复与取舍](./notes/robot-action-dispatch-improvements.md)**
   解释 Python、DDS 与 C++ 中的旧动作为何会越过清队列，并梳理三层版本校验、reset 屏障及其代价。
 
 - **[Python 上层控制链优化与工程取舍](./notes/robot-python-control-pipeline-optimizations.md)**
