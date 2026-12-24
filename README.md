@@ -109,6 +109,7 @@ flowchart LR
 #### 📌 Experience Details
 
 - [自变量机器人 | Harrix 具身推理服务](./x2robot.md)
+- **顺丰晋江中转站分拣推理集群验收** — 双机六路负载测试，记录故障切换、重启恢复与响应延迟表现。[查看验收报告](./reports/sf-jinjiang-inference-cluster-acceptance-2026-12.md)
 - [科大讯飞 | Agent 工具调用 · 对话 · 评测 · 微调蒸馏](./iflytek.md)
 - [华为 | S 级 MetaERP 替换 · 供应链 / 应付发票](./huawei.md)
 
